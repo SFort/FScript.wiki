@@ -70,8 +70,24 @@ public class MyScript implements PredicateProvider<CLASS>, Help {
 all the defaults can be found in this map `Default.getDefaultMap()`
 ## extending PredicateProviders
 create a new PredicateProvider and run:
-`Default.PROVIDER.addProvider(EXTEND_PROVIDER);`
+`PROVIDER.addProvider(EXTEND_PROVIDER);`
 
 or either of these if you need higher/lower priority or an adapter  
-`Default.PROVIDER.addProvider(EXTEND_PROVIDER, 20);`  
-`Default.PROVIDER.addProvider(EXTEND_PROVIDER, provider -> eclass -> provider.test(eclass.extended_value))`
+`PROVIDER.addProvider(EXTEND_PROVIDER, 20);`  
+`PROVIDER.addProvider(EXTEND_PROVIDER, provider -> eclass -> provider.test(eclass.extended_value))`
+
+## extending Default PredicateProviders
+should be done using the `fscript` entrypoint which loads when Default is loaded
+```
+public class InitFScript implements ModInitializer{
+    @Override
+    public void onInitialize(){
+        Default.PROVIDER.addProvider();
+    }
+}
+```
+```
+"entrypoints":{
+   "fscript": ["InitFScript"]
+}
+```
