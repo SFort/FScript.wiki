@@ -66,9 +66,9 @@ public class MyScript implements PredicateProvider<CLASS>, Help {
     }
 }
 ```
-## Need to dynamicly access PredicateProviders
+## dynamicly getting PredicateProviders
 all the defaults can be found in this map `Default.getDefaultMap()`
-## Need to extend an existing PredicateProvider
+## extending PredicateProviders
 create a new PredicateProvider and run:
 `Default.PROVIDER.addProvider(EXTEND_PROVIDER);`
 
