@@ -1,4 +1,4 @@
-Fscript shell is a version of fscript that doesn't do anything, since it removes all the minecraft dependencies removed.
+Fscript shell is a version of fscript that doesn't do anything, since it removes all the minecraft dependencies.
 
 The idea behind it being if you want FScript integration and are willing todo without the `ScriptingScreen` helper class
 
