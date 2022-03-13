@@ -15,9 +15,7 @@ repositories {
 	}
 }
 dependencies {
-	modImplementation("tf.ssf.sfort:fscript:VERSION") {
-		transitive = false
-	}
+	modImplementation("tf.ssf.sfort:fscript:VERSION")
 }
 ```
 just pass a String like so :
