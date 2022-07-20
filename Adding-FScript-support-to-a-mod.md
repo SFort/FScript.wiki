@@ -77,9 +77,9 @@ or either of these if you need higher/lower priority or an adapter
 ## extending Default PredicateProviders
 should be done using the `fscript` entrypoint which loads when Default is loaded
 ```
-public class InitFScript implements ModInitializer{
+public class InitFScript implements Runnable{
     @Override
-    public void onInitialize(){
+    public void run(){
         Default.PROVIDER.addProvider();
     }
 }
